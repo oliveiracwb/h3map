@@ -1,0 +1,4 @@
+LayerID	LayerName	PresenceBit	QualityBit	MaskExamples
+0	cobertura_solo	0	1	Partial=1, Full=11
+1	pluviosidade	2	3	Partial=100, Full=1100
+2	temperatura	4	5	Partial=10000, Full=110000

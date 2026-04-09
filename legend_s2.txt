@@ -1,0 +1,2 @@
+LayerID	LayerName	PresenceBit	QualityBit	MaskExamples
+0	3g	0	1	Partial=1, Full=11

@@ -1,0 +1,123 @@
+# ============================================
+# Dados de Mapa (arquivos do cliente)
+# ============================================
+
+# Pastas de mapas
+Rio/
+test_synthetic/
+
+# Dados de exemplo São Paulo (pode ser regenerado com gen_sao_paulo.py)
+sp_exemplo/
+
+# Arquivos de mapa avulsos
+*.gpkg
+*.tif
+*.tiff
+*.tab
+*.tif.aux.xml
+*.tiff.aux.xml
+
+# Bancos de dados gerados
+racer_db.gpkg
+x-racer_db.gpkg
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs de diagnóstico
+diag*.txt
+build_log*.txt
+
+# ============================================
+# Imagens de documentação (docs/ é versionado!)
+# ============================================
+!docs/*.png
+!docs/*.jpg
+!docs/*.svg
+
+# ============================================
+# Build artifacts (Rust)
+# ============================================
+
+/target/
+**/*.rs.bk
+*.pdb
+
+# Debug builds
+/debug/
+
+# ============================================
+# IDE & Editors
+# ============================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+
+# ============================================
+# OS files
+# ============================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ============================================
+# Python
+# ============================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================
+# Git
+# ============================================
+
+# Large files (>50MB - not suitable for Git)
+*.qcow2
+*.vdi
+*.ova
+*.iso
+*.zip
+*.tar.gz
+*.rar
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
